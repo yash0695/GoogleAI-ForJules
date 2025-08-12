@@ -1,0 +1,6 @@
+{
+  "name": "College Transport Manager",
+  "description": "Added a complete student application management system. Admins can now view, filter, and approve/reject student applications from a new 'Applications' dashboard, with a notification badge in the sidebar for pending requests. Students can now filter routes by shift (Morning/Afternoon/Evening) and must select both a pickup and drop-off point when applying.",
+  "requestFramePermissions": [],
+  "prompt": "allow the student to select routes based on campus and shift. Student should also select drop off point when applying for a route. Accordingly add a page in admin login to view pending requests with details and approve/reject them."
+}

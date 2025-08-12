@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Transport Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontSize: {
+            '3xl': '2rem', // 32px
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            primary: '#28a745',
+            accent: '#f5a623',
+            background: '#ffffff',
+            surface: '#f8f9fa',
+            'text-primary': '#212529',
+            'text-secondary': '#6c757d',
+            error: '#dc3545',
+            success: '#28a745',
+            'sidebar-background': '#3c3c3c',
+            'sidebar-hover-background': '#525252',
+            'sidebar-text': '#e2e8f0',
+            'sidebar-active-text': '#f5a623',
+            'hover-gray': '#e9ecef',
+          },
+        },
+      },
+    };
+  </script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.13.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.539.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.8.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-background text-text-primary">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
